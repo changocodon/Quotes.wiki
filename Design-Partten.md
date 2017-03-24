@@ -9,9 +9,9 @@ Create an interface.
 
 _**Shape.java**_
 
-````````````public interface Shape {````````````
-  ````````````void draw();````````````
-````````````}````````````
+`public interface Shape {`
+   `void draw();`
+`}`
 
 
 **Step 2**

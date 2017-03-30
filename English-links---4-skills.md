@@ -71,3 +71,6 @@
 * http://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug<p/>
 * http://www.youtube.com/channel/UCa6vGFO9ty8v5KZJXQxdhaw<p/>
 * http://www.youtube.com/channel/UC_aUU7HLmfcKYLvztqmIUfA<p/>
+
+## 11. 8888 câu tiếng anh thông dụng
+* http://www.mediafire.com/file/7tu94sgy9i0ik95/8888+c%C3%A2u+%C4%91%C3%A0m+tho%E1%BA%A1i+tho%E1%BA%A1i+ti%E1%BA%BFng+anh+giao+ti%E1%BA%BFp+th%C3%B4ng+d%E1%BB%A5ng.rar 

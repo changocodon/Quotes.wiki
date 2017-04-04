@@ -1,3 +1,5 @@
 * [Định nghĩa về Code tốt](https://viblo.asia/hcminh901/posts/PjxMeVjEG4YL)
 * [Session làm việc như thế nào](http://machinesaredigging.com/2013/10/29/how-does-a-web-session-work/)
+* [Session and Cookie Example](http://o7planning.org/vi/10285/tao-mot-ung-dung-java-web-don-gian-su-dung-servlet-jsp-va-jdbc)
 * [8 design patterns phải biết khi lập trình với java](http://www.thedevpiece.com/design-patterns-that-every-developer-should-know/)
+* [Design patterns and Design Principles](http://www.oodesign.com/)
